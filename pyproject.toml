@@ -1,0 +1,12 @@
+[project]
+name = "open-linkedin-skills"
+version = "0.0.1"
+description = "Skill pack for open-linkedin-api method reference"
+requires-python = ">=3.10"
+dependencies = [
+  "open-linkedin-api",
+]
+
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
